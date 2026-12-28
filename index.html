@@ -1,0 +1,18 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warung Terakhir — Bab 1</title><meta name="description" content="Game horor point-and-click: jaga warung cucur tengah malam. Jangan tanya namanya. Jangan lihat kakinya.">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="app">
+ <div id="stage"><img id="bg" src="assets/warung-luar.jpg" alt=""><div id="rain"></div><div id="vignette"></div><div id="figure" aria-hidden="true"></div>
+  <header><div class="brand">WARUNG TERAKHIR <span>Bab 1</span></div><div id="clock">23.47</div>
+  <div class="tools"><button id="btn-notes">Catatan</button><button id="btn-hint">Petunjuk</button><button id="btn-sound">Suara: Mati</button></div></header>
+  <div id="hotspots"></div>
+  <section id="panel"><div id="caption"></div><div id="speaker"></div><p id="text"></p><div id="choices"></div></section>
+  <section id="menu" class="overlay"><div class="menu-card"><p class="kicker">SELEPAS TENGAH MALAM</p><h1>Warung<br>Terakhir</h1>
+  <p class="tag">Hujan belum berhenti. Mpok As sudah pulang.<br>Di buku catatannya hanya ada dua aturan:</p>
+  <p class="rules">Jangan tanya namanya.<br>Jangan lihat kakinya.</p>
+  <button id="btn-new" class="primary">Mulai Jaga Warung</button><button id="btn-continue">Lanjutkan</button>
+  <button id="btn-endings">Koleksi Akhir <span id="ending-count"></span></button>
+  <p class="small">Headphone disarankan · 15–25 menit · progres tersimpan otomatis</p></div></section>
+  <section id="modal" class="overlay hidden"><div class="modal-card"><button id="modal-close">×</button><h2 id="modal-title"></h2><div id="modal-body"></div></div></section>
+ </div>
+</div><script src="js/assets.js"></script><script src="js/story.js"></script><script src="js/app.js"></script></body></html>
