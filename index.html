@@ -1,18 +1,24 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Warung Terakhir — Bab 1</title><meta name="description" content="Game horor point-and-click: jaga warung cucur tengah malam. Jangan tanya namanya. Jangan lihat kakinya.">
+<title>Warung Terakhir — Bab 1</title><meta name="description" content="Game horor point-and-click: jaga warung cucur tengah malam. Jelajahi warung, layani pembeli dengan tanganmu sendiri. Jangan tanya namanya. Jangan lihat kakinya.">
 <link rel="stylesheet" href="css/style.css"></head><body>
 <div id="app">
- <div id="stage"><img id="bg" src="assets/warung-luar.jpg" alt=""><div id="rain"></div><div id="vignette"></div><div id="figure" aria-hidden="true"></div>
+ <div id="stage"><img id="bg" alt=""><div id="rain"></div><div id="darkness"></div><div id="figure" aria-hidden="true"></div><div id="vignette"></div>
   <header><div class="brand">WARUNG TERAKHIR <span>Bab 1</span></div><div id="clock">23.47</div>
   <div class="tools"><button id="btn-notes">Catatan</button><button id="btn-hint">Petunjuk</button><button id="btn-sound">Suara: Mati</button></div></header>
+  <div id="objective" class="hidden"></div>
+  <div id="patience" class="hidden"><span id="patience-label">Kesabaran pembeli</span><div id="patience-bar"><div id="patience-fill"></div></div><span id="knock-count"></span></div>
   <div id="hotspots"></div>
+  <div id="toast" class="hidden"></div>
+  <section id="puzzle" class="hidden"></section>
+  <nav id="inventory" aria-label="Kantong item"></nav>
   <section id="panel"><div id="caption"></div><div id="speaker"></div><p id="text"></p><div id="choices"></div></section>
   <section id="menu" class="overlay"><div class="menu-card"><p class="kicker">SELEPAS TENGAH MALAM</p><h1>Warung<br>Terakhir</h1>
-  <p class="tag">Hujan belum berhenti. Mpok As sudah pulang.<br>Di buku catatannya hanya ada dua aturan:</p>
+  <p class="tag">Hujan belum berhenti. Mpok As sudah pulang.<br>Jelajahi warungnya, temukan bendanya, layani pembelinya dengan tanganmu sendiri.<br>Di buku catatannya hanya ada dua aturan:</p>
   <p class="rules">Jangan tanya namanya.<br>Jangan lihat kakinya.</p>
   <button id="btn-new" class="primary">Mulai Jaga Warung</button><button id="btn-continue">Lanjutkan</button>
   <button id="btn-endings">Koleksi Akhir <span id="ending-count"></span></button>
-  <p class="small">Headphone disarankan · 15–25 menit · progres tersimpan otomatis</p></div></section>
+  <label class="toggle"><input type="checkbox" id="opt-notime"> Tanpa tekanan waktu <span>(aksesibilitas — pembeli menunggu selamanya)</span></label>
+  <p class="small">Headphone disarankan · 15–25 menit · progres tersimpan otomatis · klik benda di warung untuk memeriksa</p></div></section>
   <section id="modal" class="overlay hidden"><div class="modal-card"><button id="modal-close">×</button><h2 id="modal-title"></h2><div id="modal-body"></div></div></section>
  </div>
 </div><script src="js/assets.js"></script><script src="js/story.js"></script><script src="js/app.js"></script></body></html>
